@@ -2,6 +2,7 @@ Slimy Skirmish is one of the first games I created as a fun way to learn more ab
 
 HOW TO PLAY:
 
-- Download the zip file
-- Open the "main" file
-- Open and run "Main.java" within main
+- Clone the repository into an empty folder
+- Copy the following commands into command prompt
+- javac Main.java
+- java Main
